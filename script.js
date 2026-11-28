@@ -34,13 +34,126 @@ const CONFIG = {
     }
   ],
 
-  projects: [
+    projects: [
     {
       name: 'Octodad: Dadliest Catch',
-      status: 'wip',
-      url: '',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://octodad.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nintendo.com%2Feu%2Fmedia%2Fimages%2F10_share_images%2Fgames_15%2Fwiiu_download_software_5%2FSI_WiiUDS_OctodadDadliestCatch_image1600w.jpg&f=1&nofb=1&ipt=f7a2c6864bd5719f8f02a841ef6a8156f61d5f6203ea29340634a48cfc79b8cb&ipo=images',
-      date: 'Coming Very Soon'
+      date: '11/28/26'
+    },
+    {
+      name: 'One More Lawn',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://oml.zaddy.space/',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgmcharts.com%2Fassets%2Fgame-icons%2F5378110-90a1c5bcedca1f6ec8c665331ddcb0977671bac3ca44414312640f59b1f31228.jpg%3Fv%3D1795075969&f=1&nofb=1&ipt=75b18be57e0069b55d8b78123e59d19463e13b02188c7416381807b402d5e0d0&ipo=images',
+      date: '11/23/26'
+    },
+    {
+      name: 'Melantonin',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://melatonin.zaddy.space/',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmuarrab.com%2Fimages%2Fgames%2Fpatches%2FMelatonin.webp&f=1&nofb=1&ipt=0df571c396b0b6f5d8ac7c9f73809ab0634fe8c5b7558d00d7a52e0506b99c5c&ipo=images',
+      date: '11/23/26'
+    },
+    {
+      name: 'My Singing Monsters',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://msm.zaddy.space',
+      image: 'https://i.kym-cdn.com/entries/icons/facebook/000/039/942/mysingingmonstersheader.jpg',
+      date: '11/22/26'
+    },
+    {
+      name: 'C.A.T.S.',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://cats.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRksBUbqPS0c%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=5ae82a97cbb2fa78f81dfe5798d0c225f61ae182394beab8612078013344b35f&ipo=images',
+      date: '11/20/26'
+    },
+    {
+      name: 'Dispatch',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/hctapsid/',
+      image: 'https://images-ext-1.discordapp.net/external/EKLzlZGu3_Z4JoCQW5RLeAIBSDKoHE73OuShTc-rZfk/https/image.api.playstation.com/vulcan/ap/rnd/202508/0621/a316285a09eceee300a8f0cb007599cf20aa6404a105a05a.jpg?format=webp&width=3072&height=1727',
+      date: '11/14/26'
+    },
+    {
+      name: 'Turbo Dismount',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/turbodismount/',
+      image: 'https://images-ext-1.discordapp.net/external/xNMUCq3p9rP_fW--SsuQpcrV3pkexYv8seN9Y-Tl8eE/%3Fcrop%3D1%3A1%252Csmart%26format%3Djpg%26auto%3Dwebp%26quality%3D80/https/assets-prd.ignimgs.com/2025/04/11/turbodismount-1744413039637.jpg?format=webp',
+      date: '11/10/26'
+    },
+    {
+      name: 'Find The Needle',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/FindTheNeedle/',
+      image: 'https://images-ext-1.discordapp.net/external/eX-pDcDkEahVPrZtyCJtkliMTpJCgOU45A0ArpEkem0/https/618b31e8.delivery.rocketcdn.me/wp-content/uploads/2026/10/Find-The-Needle-01.jpg?format=webp',
+      date: '11/7/26'
+    },
+    {
+      name: 'The Happyhills Homicide 2: Out For Blood',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/hhh2/',
+      image: 'https://images-ext-1.discordapp.net/external/no-ByBTJYQE0DVPwdsSkZ1PfEHxzJk4BUqbAkQ6_rmo/https/static.wixstatic.com/media/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg?format=webp',
+      date: '11/4/26'
+    },
+    {
+      name: 'Angry Birds Star Wars II',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://nawsif.github.io/absw2/',
+      image: 'https://images-ext-1.discordapp.net/external/ntxXZb9K9tzkjQhKnXorB5_lYrgkZyLAaDW8WoPysSs/%3Fcb%3D20130715193347/https/static.wikia.nocookie.net/starwars/images/b/b5/AngryBirdsStar_WarsII-Logo.png/revision/latest?format=webp',
+      date: '10/29/26'
+    },
+    {
+      name: 'Happy Wheels',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/html/happywheels',
+      image: 'https://images-ext-1.discordapp.net/external/8RCU-0C6YP1krvxl6vtmYgwaMA1LjrKtMXiNMHdHiOQ/%3Fw%3D321%26h%3D180%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP._TNiOtwp6k1jTaGs_BmfbgHaEK?format=webp',
+      date: '10/14/26'
+    },
+    {
+      name: 'Mimic Party',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/html/mimicparty',
+      image: 'https://images-ext-1.discordapp.net/external/X7HtHZLZkxnY8dSYaFZ5uwKosM1m0w_Jcxwh1TExPRo/%3Ft%3D1789831835/https/shared.fastly.steamstatic.com/store_item_assets/steam/apps/5053820/cb42d784567e89c1c409e49856ece32c9cf8ab36/header.jpg?format=webp',
+      date: '10/11/26'
+    },
+    {
+      name: 'ADOFAI',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/html/adofai',
+      image: 'https://images-ext-1.discordapp.net/external/FA45ANO6h_bKnSyWHEuhEUEumsy7j4Rp-ntDDzZCPyU/%3Fformat%3Dwebp/https/images-ext-1.discordapp.net/external/KVG0NgE5R92181t0YJ4YPJ6jxIKBiHl_bsRYbr8X_4c/%253Fw%253D304%2526h%253D180%2526c%253D7%2526r%253D0%2526o%253D7%2526dpr%253D2%2526pid%253D1.7%2526rm%253D3/https/th.bing.com/th/id/OIP.g18SCN-qzluilpBSrYqD9gHaEK?format=webp',
+      date: '10/11/26'
+    },
+    {
+      name: 'ROUNDS',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/html/rounds',
+      image: 'https://images-ext-1.discordapp.net/external/w1GeU2bvVwZLWekEGeDPfsIFVg0O_ncKuAAZVhwD1mc/%3Fw%3D308%26h%3D180%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP.ixufs-PVaOC7JjSI__xcrAHaEK?format=webp',
+      date: '10/10/26'
+    },
+    {
+      name: 'Machine Party',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nawsif.github.io/html/mpweb',
+      image: 'https://images-ext-1.discordapp.net/external/agnIFimcnK87FaoIn1Z7vy1I2BL0slaLGk6oDWDPsvs/%3Fw%3D322%26h%3D181%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP.jgW5YMaac70uJqiwNYEb_QHaEK?format=webp',
+      date: '9/19/26'
     },
     {
       name: 'Little Nightmares',
@@ -69,120 +182,8 @@ const CONFIG = {
       url: '',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fassets.altarofgaming.com%2Fwp-content%2Fuploads%2F2024%2F08%2Ffirewatch-game-cover-altar-of-gaming.jpg&f=1&nofb=1&ipt=bffb655578c33bb74cc96cbd4d7157593f6b171ab966d44fa79893125b9982d5&ipo=images',
       date: 'Coming Soon'
-    },
-    {
-      name: 'Machine Party',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/html/mpweb',
-      image: 'https://images-ext-1.discordapp.net/external/agnIFimcnK87FaoIn1Z7vy1I2BL0slaLGk6oDWDPsvs/%3Fw%3D322%26h%3D181%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP.jgW5YMaac70uJqiwNYEb_QHaEK?format=webp',
-      date: '9/19/26'
-    },
-    {
-      name: 'ROUNDS',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/html/rounds',
-      image: 'https://images-ext-1.discordapp.net/external/w1GeU2bvVwZLWekEGeDPfsIFVg0O_ncKuAAZVhwD1mc/%3Fw%3D308%26h%3D180%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP.ixufs-PVaOC7JjSI__xcrAHaEK?format=webp',
-      date: '10/10/26'
-    },
-    {
-      name: 'Mimic Party',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/html/mimicparty',
-      image: 'https://images-ext-1.discordapp.net/external/X7HtHZLZkxnY8dSYaFZ5uwKosM1m0w_Jcxwh1TExPRo/%3Ft%3D1789831835/https/shared.fastly.steamstatic.com/store_item_assets/steam/apps/5053820/cb42d784567e89c1c409e49856ece32c9cf8ab36/header.jpg?format=webp',
-      date: '10/11/26'
-    },
-    {
-      name: 'ADOFAI',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/html/adofai',
-      image: 'https://images-ext-1.discordapp.net/external/FA45ANO6h_bKnSyWHEuhEUEumsy7j4Rp-ntDDzZCPyU/%3Fformat%3Dwebp/https/images-ext-1.discordapp.net/external/KVG0NgE5R92181t0YJ4YPJ6jxIKBiHl_bsRYbr8X_4c/%253Fw%253D304%2526h%253D180%2526c%253D7%2526r%253D0%2526o%253D7%2526dpr%253D2%2526pid%253D1.7%2526rm%253D3/https/th.bing.com/th/id/OIP.g18SCN-qzluilpBSrYqD9gHaEK?format=webp',
-      date: '10/11/26'
-    },
-    {
-      name: 'Happy Wheels',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/html/happywheels',
-      image: 'https://images-ext-1.discordapp.net/external/8RCU-0C6YP1krvxl6vtmYgwaMA1LjrKtMXiNMHdHiOQ/%3Fw%3D321%26h%3D180%26c%3D7%26r%3D0%26o%3D7%26dpr%3D2%26pid%3D1.7%26rm%3D3/https/th.bing.com/th/id/OIP._TNiOtwp6k1jTaGs_BmfbgHaEK?format=webp',
-      date: '10/14/26'
-    },
-    {
-      name: 'Angry Birds Star Wars II',
-      status: 'playable',
-      aboutBlank: false,
-      url: 'https://nawsif.github.io/absw2/',
-      image: 'https://images-ext-1.discordapp.net/external/ntxXZb9K9tzkjQhKnXorB5_lYrgkZyLAaDW8WoPysSs/%3Fcb%3D20130715193347/https/static.wikia.nocookie.net/starwars/images/b/b5/AngryBirdsStar_WarsII-Logo.png/revision/latest?format=webp',
-      date: '10/29/26'
-    },
-    {
-      name: 'The Happyhills Homicide 2: Out For Blood',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/hhh2/',
-      image: 'https://images-ext-1.discordapp.net/external/no-ByBTJYQE0DVPwdsSkZ1PfEHxzJk4BUqbAkQ6_rmo/https/static.wixstatic.com/media/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg?format=webp',
-      date: '11/4/26'
-    },
-    {
-      name: 'Find The Needle',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/FindTheNeedle/',
-      image: 'https://images-ext-1.discordapp.net/external/eX-pDcDkEahVPrZtyCJtkliMTpJCgOU45A0ArpEkem0/https/618b31e8.delivery.rocketcdn.me/wp-content/uploads/2026/10/Find-The-Needle-01.jpg?format=webp',
-      date: '11/7/26'
-    },
-    {
-      name: 'Turbo Dismount',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/turbodismount/',
-      image: 'https://images-ext-1.discordapp.net/external/xNMUCq3p9rP_fW--SsuQpcrV3pkexYv8seN9Y-Tl8eE/%3Fcrop%3D1%3A1%252Csmart%26format%3Djpg%26auto%3Dwebp%26quality%3D80/https/assets-prd.ignimgs.com/2025/04/11/turbodismount-1744413039637.jpg?format=webp',
-      date: '11/10/26'
-    },
-    {
-      name: 'Dispatch',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://nawsif.github.io/hctapsid/',
-      image: 'https://images-ext-1.discordapp.net/external/EKLzlZGu3_Z4JoCQW5RLeAIBSDKoHE73OuShTc-rZfk/https/image.api.playstation.com/vulcan/ap/rnd/202508/0621/a316285a09eceee300a8f0cb007599cf20aa6404a105a05a.jpg?format=webp&width=3072&height=1727',
-      date: '11/14/26'
-    },
-    {
-      name: 'C.A.T.S.',
-      status: 'playable',
-      aboutBlank: false,
-      url: 'https://cats.zaddy.space',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRksBUbqPS0c%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=5ae82a97cbb2fa78f81dfe5798d0c225f61ae182394beab8612078013344b35f&ipo=images',
-      date: '11/20/26'
-    },
-    {
-      name: 'My Singing Monsters',
-      status: 'playable',
-      aboutBlank: false,
-      url: 'https://msm.zaddy.space',
-      image: 'https://i.kym-cdn.com/entries/icons/facebook/000/039/942/mysingingmonstersheader.jpg',
-      date: '11/22/26'
-    },
-    {
-      name: 'One More Lawn',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://oml.zaddy.space/',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgmcharts.com%2Fassets%2Fgame-icons%2F5378110-90a1c5bcedca1f6ec8c665331ddcb0977671bac3ca44414312640f59b1f31228.jpg%3Fv%3D1795075969&f=1&nofb=1&ipt=75b18be57e0069b55d8b78123e59d19463e13b02188c7416381807b402d5e0d0&ipo=images',
-      date: '11/23/26'
-    },
-    {
-      name: 'Melantonin',
-      status: 'playable',
-      aboutBlank: true,
-      url: 'https://melatonin.zaddy.space/',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmuarrab.com%2Fimages%2Fgames%2Fpatches%2FMelatonin.webp&f=1&nofb=1&ipt=0df571c396b0b6f5d8ac7c9f73809ab0634fe8c5b7558d00d7a52e0506b99c5c&ipo=images',
-      date: '11/23/26'
     }
-  ]
+  ],
 };
 
 const $ = selector => document.querySelector(selector);
