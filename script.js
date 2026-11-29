@@ -182,6 +182,13 @@ const CONFIG = {
       url: '',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fassets.altarofgaming.com%2Fwp-content%2Fuploads%2F2024%2F08%2Ffirewatch-game-cover-altar-of-gaming.jpg&f=1&nofb=1&ipt=bffb655578c33bb74cc96cbd4d7157593f6b171ab966d44fa79893125b9982d5&ipo=images',
       date: 'Coming Soon'
+    },
+    {
+      name: 'Cooking Fever',
+      status: 'wip',
+      url: '',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fd30fyg9bwlgx48.cloudfront.net%2Fwp-content%2Fuploads%2F2022%2F12%2FGallery-img-CookingFever-5-1420-1080-px.png&f=1&nofb=1&ipt=f11ecaa928730a1375f455d32bacede0af16d276ec012b77ac2cc33d318afcbe&ipo=images',
+      date: 'Coming Soon'
     }
   ],
 };
