@@ -39,7 +39,7 @@ const CONFIG = {
       name: 'Cooking Fever',
       status: 'playable',
       url: 'https://cf.zaddy.space',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fd30fyg9bwlgx48.cloudfront.net%2Fwp-content%2Fuploads%2F2022%2F12%2FGallery-img-CookingFever-5-1420-1080-px.png&f=1&nofb=1&ipt=f11ecaa928730a1375f455d32bacede0af16d276ec012b77ac2cc33d318afcbe&ipo=images',
+      image: 'https://image.winudf.com/v2/image1/Y29tLm5vcmRjdXJyZW50LmNhbnRlZW5oZF9iYW5uZXJfMTY0MjY2OTA1M18wNTU/banner.jpg?fakeurl=1',
       date: '11/29/26'
     },
     {
