@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Bus Derby',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://busderby.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fdimensiontechnics.com%2Fimages%2Fgames%2F9292f3a62742a8fbcf8dab193e33a62e_qkf9t.jpg&f=1&nofb=1&ipt=94114731ad67a513973ae3260720349bb1e1578bdad87ca250582f34d9a48ec8&ipo=images',
+      date: '11/29/26'
+    },
+    {
       name: 'Octodad: Dadliest Catch',
       status: 'playable',
       aboutBlank: true,
