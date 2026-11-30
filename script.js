@@ -38,6 +38,7 @@ const CONFIG = {
     {
       name: 'The Baby In Yellow',
       status: 'playable',
+      aboutBlank: true,
       url: 'https://tbiy.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgaming-cdn.com%2Fimages%2Fproducts%2F14267%2Forig-fallback-v1%2Fthe-baby-in-yellow-pc-game-steam-cover.jpg%3Fv%3D1730121620&f=1&nofb=1&ipt=7e7ee53e22e1dcca1c9643fec0159ef178637f9aae9606752319880b56d01be1&ipo=images',
       date: '11/30/26'
@@ -45,6 +46,7 @@ const CONFIG = {
     {
       name: 'Cooking Fever',
       status: 'playable',
+      aboutBlank: false,
       url: 'https://cf.zaddy.space',
       image: 'https://image.winudf.com/v2/image1/Y29tLm5vcmRjdXJyZW50LmNhbnRlZW5oZF9iYW5uZXJfMTY0MjY2OTA1M18wNTU/banner.jpg?fakeurl=1',
       date: '11/29/26'
