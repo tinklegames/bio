@@ -46,7 +46,7 @@ const CONFIG = {
     {
       name: 'Octodad: Dadliest Catch',
       status: 'playable',
-      aboutBlank: true,
+      aboutBlank: false,
       url: 'https://octodad.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nintendo.com%2Feu%2Fmedia%2Fimages%2F10_share_images%2Fgames_15%2Fwiiu_download_software_5%2FSI_WiiUDS_OctodadDadliestCatch_image1600w.jpg&f=1&nofb=1&ipt=f7a2c6864bd5719f8f02a841ef6a8156f61d5f6203ea29340634a48cfc79b8cb&ipo=images',
       date: '11/28/26'
