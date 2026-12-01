@@ -111,7 +111,7 @@ const CONFIG = {
       name: 'Dispatch',
       status: 'playable',
       aboutBlank: true,
-      url: 'https://nawsif.github.io/hctapsid/',
+      url: 'https://dispatch.zaddy.space',
       image: 'https://images-ext-1.discordapp.net/external/EKLzlZGu3_Z4JoCQW5RLeAIBSDKoHE73OuShTc-rZfk/https/image.api.playstation.com/vulcan/ap/rnd/202508/0621/a316285a09eceee300a8f0cb007599cf20aa6404a105a05a.jpg?format=webp&width=3072&height=1727',
       date: '11/14/26'
     },
@@ -119,7 +119,7 @@ const CONFIG = {
       name: 'Turbo Dismount',
       status: 'playable',
       aboutBlank: true,
-      url: 'https://nawsif.github.io/turbodismount/',
+      url: 'https://td.zaddy.space',
       image: 'https://images-ext-1.discordapp.net/external/xNMUCq3p9rP_fW--SsuQpcrV3pkexYv8seN9Y-Tl8eE/%3Fcrop%3D1%3A1%252Csmart%26format%3Djpg%26auto%3Dwebp%26quality%3D80/https/assets-prd.ignimgs.com/2025/04/11/turbodismount-1744413039637.jpg?format=webp',
       date: '11/10/26'
     },
@@ -127,7 +127,7 @@ const CONFIG = {
       name: 'Find The Needle',
       status: 'playable',
       aboutBlank: true,
-      url: 'https://nawsif.github.io/FindTheNeedle/',
+      url: 'https://ftn.zaddy.space',
       image: 'https://images-ext-1.discordapp.net/external/eX-pDcDkEahVPrZtyCJtkliMTpJCgOU45A0ArpEkem0/https/618b31e8.delivery.rocketcdn.me/wp-content/uploads/2026/10/Find-The-Needle-01.jpg?format=webp',
       date: '11/7/26'
     },
@@ -135,7 +135,7 @@ const CONFIG = {
       name: 'The Happyhills Homicide 2: Out For Blood',
       status: 'playable',
       aboutBlank: true,
-      url: 'https://nawsif.github.io/hhh2/',
+      url: 'https://hhh2.zaddy.space',
       image: 'https://images-ext-1.discordapp.net/external/no-ByBTJYQE0DVPwdsSkZ1PfEHxzJk4BUqbAkQ6_rmo/https/static.wixstatic.com/media/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/b06961_4e852a7f02ab43c8b9f2e49b40f466b0~mv2.jpg?format=webp',
       date: '11/4/26'
     },
