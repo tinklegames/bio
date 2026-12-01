@@ -38,7 +38,7 @@ const CONFIG = {
     {
       name: 'Toilet Time',
       status: 'playable',
-      aboutBlank: true,
+      aboutBlank: false,
       url: 'https://toilet.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSeTxsoJquso%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=8aa69495072888ffa5a5d6c954e0df6cd6e26bd173f4fa648a56fd3dd81df9ac&ipo=images',
       date: '11/30/26'
