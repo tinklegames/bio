@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Superliminal',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://superliminal.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.winudf.com%2Fv2%2Fimage1%2FY29tLm5vb2RsZWNha2Uuc3VwZXJsaW1pbmFsX3NjcmVlbl8wXzE3MTk0MTg4MThfMDMz%2Fscreen-0.jpg%3Ffakeurl%3D1%26type%3D.jpg&f=1&nofb=1&ipt=0b8a423cec3f058292ada1267436fa5034334e3d9f0716f8c7b141af5a317aea&ipo=images',
+      date: '12/06/26'
+    },
+    {
       name: 'Toilet Time',
       status: 'playable',
       aboutBlank: false,
