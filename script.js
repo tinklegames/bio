@@ -210,13 +210,6 @@ const CONFIG = {
       date: 'Coming Soon'
     },
     {
-      name: 'Superliminal',
-      status: 'wip',
-      url: '',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages4.alphacoders.com%2F118%2F1181163.jpg&f=1&nofb=1&ipt=209c136d348d932a24885593cd0ac90853318a743518c74f1819ec09df906bf3&ipo=images',
-      date: 'Coming Soon'
-    },
-    {
       name: 'Firewatch',
       status: 'wip',
       url: '',
