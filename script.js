@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Nidhogg',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://nidhogg.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2F8g9yqq7Np6k%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=a862024a712b5bd71746338fa8d71bca876070f33a19fecf8a4801098393044a&ipo=images',
+      date: '12/09/26'
+    },
+    {
       name: 'Superliminal',
       status: 'playable',
       aboutBlank: true,
