@@ -36,6 +36,22 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Royal Match',
+      status: 'wip',
+      aboutBlank: true,
+      url: '',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fapps2go.net%2Fimages%2Fuploads%2Fr-match.png&f=1&nofb=1&ipt=b72dddbb0005cb21218e25fb7f1e7dd516edfa8f18659696ed22f5bcc9978c60&ipo=images',
+      date: 'Coming Today'
+    },
+    {
+      name: 'Aggretsuko: Match 3 Puzzle',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://aggretsuko.zaddy.space',
+      image: 'https://img.tapimg.net/market/images/05ff4af5dd9c295d385a2bc91d9a06ab.jpg?imageView2/2/w/720/h/720/q/80/format/jpg/interlace/1/ignore-error/1&t=1',
+      date: '12/10/26'
+    },
+    {
       name: 'Nidhogg',
       status: 'playable',
       aboutBlank: true,
