@@ -36,12 +36,12 @@ const CONFIG = {
 
     projects: [
     {
-      name: 'Royal Match',
-      status: 'wip',
+      name: 'Round and Round Inc.',
+      status: 'playable',
       aboutBlank: true,
-      url: '',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fapps2go.net%2Fimages%2Fuploads%2Fr-match.png&f=1&nofb=1&ipt=b72dddbb0005cb21218e25fb7f1e7dd516edfa8f18659696ed22f5bcc9978c60&ipo=images',
-      date: 'Coming Soon'
+      url: 'https://rari.zaddy.space',
+      image: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455960/ac6c111b70e15b1ed457cd3094f0132d01f29775/header.jpg?t=1796182124',
+      date: '12/16/26'
     },
     {
       name: 'Aggretsuko: Match 3 Puzzle',
@@ -238,6 +238,14 @@ const CONFIG = {
       status: 'wip',
       url: '',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fassets.altarofgaming.com%2Fwp-content%2Fuploads%2F2024%2F08%2Ffirewatch-game-cover-altar-of-gaming.jpg&f=1&nofb=1&ipt=bffb655578c33bb74cc96cbd4d7157593f6b171ab966d44fa79893125b9982d5&ipo=images',
+      date: 'Coming Soon'
+    },
+    {
+      name: 'Royal Match',
+      status: 'wip',
+      aboutBlank: true,
+      url: '',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fapps2go.net%2Fimages%2Fuploads%2Fr-match.png&f=1&nofb=1&ipt=b72dddbb0005cb21218e25fb7f1e7dd516edfa8f18659696ed22f5bcc9978c60&ipo=images',
       date: 'Coming Soon'
     }
   ],
