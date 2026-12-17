@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Leaf it Alone',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://leaf.zaddy.space',
+      image: 'https://i.ytimg.com/vi/y7uBgGcv0TQ/maxresdefault.jpg',
+      date: '12/16/26'
+    },
+    {
       name: 'Round and Round Inc.',
       status: 'playable',
       aboutBlank: true,
