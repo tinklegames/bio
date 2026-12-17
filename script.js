@@ -48,7 +48,7 @@ const CONFIG = {
       status: 'playable',
       aboutBlank: true,
       url: 'https://rari.zaddy.space',
-      image: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455960/ac6c111b70e15b1ed457cd3094f0132d01f29775/header.jpg?t=1796182124',
+      image: 'https://clan.akamai.steamstatic.com/images/46618161/3e1cca27773f68486a84b2b90f02b46a7d7a0e5e_400x225.png',
       date: '12/16/26'
     },
     {
