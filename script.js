@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Potato Please',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://potatoes.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Findiebunny.com%2Fuploads%2Fpotato_please_trailer_thumbnail_746baafef2.jpg&f=1&nofb=1&ipt=493ffd1e75d1af2726c8a2e4cfb4387e1aec0be423c29634c9f3164856ee50f0&ipo=images',
+      date: '12/17/26'
+    },
+    {
       name: 'Leaf it Alone',
       status: 'playable',
       aboutBlank: true,
