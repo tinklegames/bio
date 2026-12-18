@@ -41,7 +41,7 @@ const CONFIG = {
       aboutBlank: true,
       url: 'https://bbr2.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nintendo.com%2Feu%2Fmedia%2Fimages%2F10_share_images%2Fgames_15%2Fnintendo_switch_download_software_1%2FH2x1_NSwitchDS_BeachBuggyRacing2IslandAdventure_image1600w.jpg&f=1&nofb=1&ipt=681103b7e6a0e7c1fad9af0fb2833878d403e10402462721675af0938b61c10b&ipo=images',
-      date: '12/17/26'
+      date: '12/18/26'
     },
     {
       name: 'Potato Please',
