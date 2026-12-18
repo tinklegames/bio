@@ -52,6 +52,14 @@ const CONFIG = {
       date: '12/16/26'
     },
     {
+      name: 'CRACK',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://crack.zaddy.space',
+      image: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312190/9dfa7d4efdcc88aa5663a31f02633391eb5ef843/header.jpg?t=1796670316',
+      date: '12/14/26'
+    },
+    {
       name: 'Aggretsuko: Match 3 Puzzle',
       status: 'playable',
       aboutBlank: false,
