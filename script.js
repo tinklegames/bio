@@ -192,7 +192,7 @@ const CONFIG = {
       status: 'playable',
       aboutBlank: true,
       url: 'https://ftn.zaddy.space',
-      image: 'https://images-ext-1.discordapp.net/external/eX-pDcDkEahVPrZtyCJtkliMTpJCgOU45A0ArpEkem0/https/618b31e8.delivery.rocketcdn.me/wp-content/uploads/2026/10/Find-The-Needle-01.jpg?format=webp',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgamingnerd.net%2Fwp-content%2Fuploads%2F2026%2F09%2Ffind-the-needle-spiel-demo-steam.webp&f=1&nofb=1&ipt=183bed4118ff5ba560f285d133eb0ef7e4ebd2a668908d319d1aa991fbffc904&ipo=images',
       date: '11/7/26'
     },
     {
