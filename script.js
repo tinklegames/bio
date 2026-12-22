@@ -36,6 +36,36 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'CookieRun: Kingdom',
+      status: 'wip',
+      url: '',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftryhardguides.com%2Fwp-content%2Fuploads%2F2023%2F01%2Ffeatured-cookie-run-kingdom.jpg&f=1&nofb=1&ipt=9bc1aaa8aceddba37fcff6fc5e48db3d3f9f3f1c3ce7a3a4d4ebad50ddd96cde&ipo=images',
+      date: 'Coming Soon'
+    },
+    {
+      name: 'Burglin Gnomes',
+      status: 'wip',
+      url: '',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgaming-cdn.com%2Fimages%2Fproducts%2F21663%2Forig%2Fburglin-gnomes-pc-steam-cover.jpg%3Fv%3D1770212126&f=1&nofb=1&ipt=f45de05dceb911435f12e712e97e9e0d32f4ac038906faa6be0064186f567f84&ipo=images',
+      date: 'Coming Soon'
+    },
+    {
+      name: 'SHRED A BILLION',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://shred.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.dlcompare.com%2Fnews_slider%2Fupload%2Fnews%2Fimage%2Fen-shred-a-billion-guide-tools-u-f1d351ae-image-f1d3519b.jpg.webp&f=1&nofb=1&ipt=2d573262cbd410f589729aedc72bf234010250393d0e19cc39581213f52494c9&ipo=images',
+      date: '12/22/26'
+    },
+    {
+      name: 'Shellshock Live',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://shellshock.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F326460%2Fcapsule_616x353.jpg%3Ft%3D1683306935&f=1&nofb=1&ipt=428a0f0d2c680fb7a7436b33986743ec54b89638b6ef67f0896a41885ec5931d&ipo=images',
+      date: '12/22/26'
+    },
+    {
       name: 'Beach Buggy Racing 2',
       status: 'playable',
       aboutBlank: true,
@@ -270,14 +300,6 @@ const CONFIG = {
       status: 'wip',
       url: '',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fassets.altarofgaming.com%2Fwp-content%2Fuploads%2F2024%2F08%2Ffirewatch-game-cover-altar-of-gaming.jpg&f=1&nofb=1&ipt=bffb655578c33bb74cc96cbd4d7157593f6b171ab966d44fa79893125b9982d5&ipo=images',
-      date: 'Coming Soon'
-    },
-    {
-      name: 'Royal Match',
-      status: 'wip',
-      aboutBlank: true,
-      url: '',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fapps2go.net%2Fimages%2Fuploads%2Fr-match.png&f=1&nofb=1&ipt=b72dddbb0005cb21218e25fb7f1e7dd516edfa8f18659696ed22f5bcc9978c60&ipo=images',
       date: 'Coming Soon'
     }
   ],
