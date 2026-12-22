@@ -66,6 +66,14 @@ const CONFIG = {
       date: '12/22/26'
     },
     {
+      name: 'Tape To Tape',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://tapetotape.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fbleedingcool.com%2Fwp-content%2Fuploads%2F2023%2F01%2FTape-To-Tape-Banner-Art-1200x628.jpg&f=1&nofb=1&ipt=3417881948415f89e3720a3bba6f3b535478d631ea4321db0551a9763c22ec6c&ipo=images',
+      date: '12/19/26'
+    },
+    {
       name: 'Beach Buggy Racing 2',
       status: 'playable',
       aboutBlank: true,
