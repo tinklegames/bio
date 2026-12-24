@@ -184,7 +184,7 @@ const CONFIG = {
       status: 'playable',
       aboutBlank: true,
       url: 'https://oml.zaddy.space/',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgmcharts.com%2Fassets%2Fgame-icons%2F5378110-90a1c5bcedca1f6ec8c665331ddcb0977671bac3ca44414312640f59b1f31228.jpg%3Fv%3D1795075969&f=1&nofb=1&ipt=75b18be57e0069b55d8b78123e59d19463e13b02188c7416381807b402d5e0d0&ipo=images',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fzeigames.com%2Fuploads%2Fmonthly_2026_11%2Fone-more-lawn.webp.d0ee505db00589ee93607ecfd5eb54df.webp&f=1&nofb=1&ipt=52239fc2ec64423370ba001fc08285e881837b43423bbc3a30de7ce39788e40a&ipo=images',
       date: '11/23/26'
     },
     {
