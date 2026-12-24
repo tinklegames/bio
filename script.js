@@ -45,7 +45,7 @@ const CONFIG = {
     },
     {
       name: 'Burglin Gnomes',
-      status: 'wip',
+      status: 'playable',
       aboutBlank: true,
       url: 'https://gnomis.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgaming-cdn.com%2Fimages%2Fproducts%2F21663%2Forig%2Fburglin-gnomes-pc-steam-cover.jpg%3Fv%3D1770212126&f=1&nofb=1&ipt=f45de05dceb911435f12e712e97e9e0d32f4ac038906faa6be0064186f567f84&ipo=images',
