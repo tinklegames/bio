@@ -37,17 +37,19 @@ const CONFIG = {
     projects: [
     {
       name: 'CookieRun: Kingdom',
-      status: 'wip',
-      url: '',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://crkgame.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftryhardguides.com%2Fwp-content%2Fuploads%2F2023%2F01%2Ffeatured-cookie-run-kingdom.jpg&f=1&nofb=1&ipt=9bc1aaa8aceddba37fcff6fc5e48db3d3f9f3f1c3ce7a3a4d4ebad50ddd96cde&ipo=images',
-      date: 'Coming Soon'
+      date: '12/23/26'
     },
     {
       name: 'Burglin Gnomes',
       status: 'wip',
-      url: '',
+      aboutBlank: true,
+      url: 'https://gnomis.zaddy.space',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgaming-cdn.com%2Fimages%2Fproducts%2F21663%2Forig%2Fburglin-gnomes-pc-steam-cover.jpg%3Fv%3D1770212126&f=1&nofb=1&ipt=f45de05dceb911435f12e712e97e9e0d32f4ac038906faa6be0064186f567f84&ipo=images',
-      date: 'Coming Soon'
+      date: '12/23/26'
     },
     {
       name: 'SHRED A BILLION',
