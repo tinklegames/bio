@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Liars Bar',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://liarsmobile.zaddy.space',
+      image: 'https://i.ytimg.com/vi/1Z-qoBl7xtw/maxresdefault.jpg',
+      date: '12/24/26'
+    },
+    {
       name: 'CookieRun: Kingdom',
       status: 'playable',
       aboutBlank: false,
