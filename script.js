@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Thank You Bus Driver',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://tybd.zaddy.space',
+      image: 'https://assets.doublefine.com/shared/wallpapers/Thank-You-Bus-Driver-Announce-Wallpaper-Desktop-Quad-HD-2560x1440.jpeg',
+      date: '12/25/26'
+    },
+    {
       name: 'Liars Bar',
       status: 'playable',
       aboutBlank: false,
