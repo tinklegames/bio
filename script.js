@@ -44,6 +44,14 @@ const CONFIG = {
       date: '12/25/26'
     },
     {
+      name: 'Kill It With Fire',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://kiwf.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn1.epicgames.com%2F23aa88cfbedf4dceb1c6a41e2c0eafc0%2Foffer%2FEGS_KillItWithFire_CaseyDonnellanGamesLLC_G1C_00-1920x1080-b89f2df7c62416d74eca5d2d9297cac3.jpg&f=1&nofb=1&ipt=ae4a0ddd649d0470d6437ee5fdcd111ccc5bf6950f7deb5927403f28e32be8b8&ipo=images',
+      date: '12/24/26'
+    },
+    {
       name: 'Liars Bar',
       status: 'playable',
       aboutBlank: false,
