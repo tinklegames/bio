@@ -36,9 +36,25 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Ballest of Them All',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://ballest.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F3339810%2F6b7310fc4a86d6888077403035734b2d5f426b93%2Fcapsule_616x353.jpg%3Ft%3D1784307034&f=1&nofb=1&ipt=4a16f81c5e6e499509f71c623c888c8333846569271c9a794513f4348c034058&ipo=images',
+      date: '12/27/26'
+    },
+    {
+      name: 'Cat Mail Co.',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://catmail.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4380490%2F6e4907425b2795c1c7e35dd454d4970266178288%2Fcapsule_616x353.jpg%3Ft%3D1783495980&f=1&nofb=1&ipt=7859190fc879051556bbaa51e4580c9fd66feed9b4f0f8bc4696aa0e7e4a8ffc&ipo=images',
+      date: '12/26/26'
+    },
+    {
       name: 'Thank You Bus Driver',
       status: 'playable',
-      aboutBlank: true,
+      aboutBlank: false,
       url: 'https://tybd.zaddy.space',
       image: 'https://assets.doublefine.com/shared/wallpapers/Thank-You-Bus-Driver-Announce-Wallpaper-Desktop-Quad-HD-2560x1440.jpeg',
       date: '12/25/26'
