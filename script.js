@@ -52,6 +52,14 @@ const CONFIG = {
       date: '12/26/26'
     },
     {
+      name: 'Finals Week',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://finalsweek.zaddy.space',
+      image: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4715160/3d05c4f85866620b0b47754e30414cb4414b42dc/header.jpg?t=1797332127',
+      date: '12/26/26'
+    },
+    {
       name: 'Thank You Bus Driver',
       status: 'playable',
       aboutBlank: false,
