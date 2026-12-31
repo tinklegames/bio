@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Rocket League Sideswipe',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://rlssweb.pages.dev',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fphotos5.appleinsider.com%2Fgallery%2F45876-89269-rocket-league-sideswipe-xl.jpg&f=1&nofb=1&ipt=ef0d2531ceed25ede851193e3c7276334ea72924009cd7495bc4f8f718ae5d70&ipo=images',
+      date: '12/31/26'
+    },
+    {
       name: 'Tidy House: Clean Room Sort',
       status: 'playable',
       aboutBlank: false,
