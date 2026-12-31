@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Tidy House: Clean Room Sort',
+      status: 'playable',
+      aboutBlank: false,
+      url: 'https://tidyhouse.zaddy.space',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81-h21zSKwL.jpg&f=1&nofb=1&ipt=0131b6d84076b778f8306da8790316ad46b8daad7ef69b955b67de4601caf466&ipo=images',
+      date: '12/30/26'
+    },
+    {
       name: 'Ballest of Them All',
       status: 'playable',
       aboutBlank: false,
