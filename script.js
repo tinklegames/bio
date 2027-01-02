@@ -36,6 +36,14 @@ const CONFIG = {
 
     projects: [
     {
+      name: 'Megabonk',
+      status: 'playable',
+      aboutBlank: true,
+      url: 'https://megabonk.pages.dev',
+      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ffrankgamer.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fmegabonk-pc-steam-cover.jpg&f=1&nofb=1&ipt=54cfe8e8a4f4a830b2fae4b6dc6980e71b6ccb8f4dc370e16bc74a3b95c9d55a&ipo=images',
+      date: '1/1/27'
+    },
+    {
       name: 'Rocket League Sideswipe',
       status: 'playable',
       aboutBlank: false,
